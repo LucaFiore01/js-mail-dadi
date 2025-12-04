@@ -5,11 +5,11 @@
 Stabilire il vincitore, in base a chi fa il punteggio più alto.*/
 
 //genero un numero random per il giocatore
-var playerNumber = Math.floor(Math.random() * 6) + 1;
+let playerNumber = Math.floor(Math.random() * 6) + 1;
 console.log("Numero del giocatore: " + playerNumber);
 
 //genero un numero random per il computer
-var computerNumber = Math.floor(Math.random() * 6) + 1;
+let computerNumber = Math.floor(Math.random() * 6) + 1;
 console.log("Numero del computer: " + computerNumber);
 
 //stabilisco il vincitore
